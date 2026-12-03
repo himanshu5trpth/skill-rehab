@@ -38,16 +38,24 @@ All runtime scripts, references, and logo assets ship inside each package. Host 
 
 ## Install from GitHub or direct download
 
-This repository works directly as a browseable plugin marketplace for Claude and Antigravity, or as a standalone download for ChatGPT, Codex, and local CLI use.
+This single repository works directly for **Claude**, **Antigravity**, **ChatGPT / Codex**, and local CLI use.
 
 ```shell
-# Claude (browse and install directly from GitHub)
+# Claude (run inside Claude)
 /plugin marketplace add himanshu5trpth/skill-rehab
 /plugin install skill-rehab@skill-rehab-marketplace
 
-# Antigravity (clone or download, then install locally)
-git clone https://github.com/himanshu5trpth/skill-rehab.git
-agy plugin install --local ./skill-rehab
+# Antigravity (Windows PowerShell)
+git clone https://github.com/himanshu5trpth/skill-rehab.git "$HOME\.gemini\config\plugins\skill-rehab"
+
+# Antigravity (macOS / Linux)
+git clone https://github.com/himanshu5trpth/skill-rehab.git ~/.gemini/config/plugins/skill-rehab
+
+# ChatGPT / Codex (Windows PowerShell)
+git clone https://github.com/himanshu5trpth/skill-rehab.git "$HOME\.codex\skills\skill-rehab"
+
+# Direct ZIP download
+curl -L -o skill-rehab.zip https://github.com/himanshu5trpth/skill-rehab/archive/refs/heads/main.zip
 ```
 
 ## Quick start
