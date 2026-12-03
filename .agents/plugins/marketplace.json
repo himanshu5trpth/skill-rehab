@@ -1,0 +1,13 @@
+{
+  "name": "skill-rehab-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "skill-rehab",
+      "source": "./",
+      "description": "Test, evaluate, diagnose, and iteratively improve other AI skills using a Causal Knowledge Graph, weighted rubrics, and The Rehab Parole Board."
+    }
+  ]
+}

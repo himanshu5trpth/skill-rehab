@@ -1,0 +1,18 @@
+{
+  "name": "skill-rehab",
+  "version": "0.2.0",
+  "description": "Test, grade, diagnose, and iteratively improve AI skills using a Causal Knowledge Graph, weighted rubrics, and The Rehab Parole Board.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "repository": "https://github.com/himanshu5trpth/skill-rehab",
+  "license": "MIT",
+  "keywords": [
+    "ai-skills",
+    "skill-evaluation",
+    "causal-knowledge-graph",
+    "rehab-parole-board",
+    "agent-testing",
+    "rehab"
+  ]
+}

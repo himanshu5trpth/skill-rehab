@@ -36,6 +36,20 @@ AI skills often fail silently. A skill may skip a prerequisite, trigger on the w
 
 All runtime scripts, references, and logo assets ship inside each package. Host execution requires Python 3.10 or later and zero third-party packages. Subagent execution and web search come from the host environment.
 
+## Install from GitHub or direct download
+
+This repository works directly as a browseable plugin marketplace for Claude and Antigravity, or as a standalone download for ChatGPT, Codex, and local CLI use.
+
+```shell
+# Claude (browse and install directly from GitHub)
+/plugin marketplace add himanshu5trpth/skill-rehab
+/plugin install skill-rehab@skill-rehab-marketplace
+
+# Antigravity (clone or download, then install locally)
+git clone https://github.com/himanshu5trpth/skill-rehab.git
+agy plugin install --local ./skill-rehab
+```
+
 ## Quick start
 
 Put the package directory on `PATH` to run `rehab.cmd` on Windows or `sh ./rehab` on Unix. You can also invoke the Python script directly.
